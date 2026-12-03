@@ -25,7 +25,7 @@ A browser-based multiplayer social deduction game built using Phaser, JavaScript
 
 ## Projects
 
-### AURORA
+### [AURORA](https://aurora-workspace.onrender.com/)
 Independent full-stack student collaboration platform featuring messaging, project management, and AI-assisted workflows.
 
 ### [KeyFlash](https://github.com/Daafir-Rifaad/KeyFlash)
