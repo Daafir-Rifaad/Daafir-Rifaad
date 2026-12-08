@@ -1,35 +1,39 @@
 # DAAFIR RIFAAD
 
-**Software Development | Game Development | Computer Science & AI**
+**Computer Science & AI | Game Development | Reverse Engineering**
 
-I'm a Computer Science undergraduate specializing in Artificial Intelligence, interested in building software, interactive experiences, and exploring new technologies.
+I'm a Computer Science undergraduate specializing in Artificial Intelligence, interested in building softwares, Game development, reverse engineering, interactive experiences, and exploring new technologies.
 
 ---
 
 ## About Me
 
 - 🎓 Studying Computer Science with AI at NIBM.
-- 🎮 Interested in game development and software engineering.
-- 💻 Enjoy working with C++, JavaScript, and C#.
-- 🛠️ Interested in understanding how software works and building practical applications.
+- 🎮 Interested in game development and reverse engineering.
+- 💻 Enjoy working with C++, JavaScript, and AI related topics.
+- 🛠️ Interested in understanding how software works and disassembling existing systems to build better ones.
+
+---
 
 ## Featured Project
 
-### Browser-Based Social Deduction Game
+### [AURORA](https://aurora-workspace.onrender.com/)
+
+Independent full-stack student collaboration platform featuring project management, skill tracking , messaging, file sharing and AI-assisted workflows.
+
+### [KeyFlash](https://github.com/Daafir-Rifaad/KeyFlash)
+
+A C# Windows desktop utility for managing Lenovo keyboard lighting, developed through an AI-assisted iterative workflow.
+
+### Browser-Based Game Development
 
 **Status:** In Development
 
-A browser-based multiplayer social deduction game built using Phaser, JavaScript, Vite, and Node.js.
+Exploring technolies such as Phaser, JavaScript, Vite, and Node.js with browser based multiplayer game development.
 
 *Further project details are currently private.*
 
 ## Projects
-
-### AURORA
-Independent full-stack student collaboration platform featuring messaging, project management, and AI-assisted workflows.
-
-### [KeyFlash](https://github.com/Daafir-Rifaad/KeyFlash)
-A C# Windows desktop utility for managing Lenovo keyboard lighting, developed through an AI-assisted iterative workflow.
 
 ### [Library Management System](https://github.com/Daafir-Rifaad/library-management-system-cpp)
 A C++ command-line application for managing books and users with persistent local storage.
