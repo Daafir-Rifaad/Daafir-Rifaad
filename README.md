@@ -2,7 +2,7 @@
 
 **Computer Science & AI | Game Development | Reverse Engineering**
 
-I'm a Computer Science undergraduate specializing in Artificial Intelligence, interested in building softwares, Game development, reverse engineering, interactive experiences, and exploring new technologies.
+I'm a Computer Science undergraduate specializing in Artificial Intelligence, with a passion for software engineering, game development, reverse engineering, and building interactive experiences while constantly exploring new technologies.
 
 ---
 
@@ -26,7 +26,7 @@ Independent full-stack student collaboration platform featuring project manageme
 
 ### [KeyFlash](https://github.com/Daafir-Rifaad/KeyFlash)
 
-An open-source Windows utility built in C# that makes the keyboard backlight respond to keypresses.
+An open-source Windows utility built in C# to give visual feedback on keypress with flashing backlights.
 Specifically made for Lenovo laptop keyboards.  
 
 ---
@@ -48,6 +48,8 @@ Exploring technolies such as Phaser, JavaScript, Vite, and Node.js with browser 
 **Status:** In Development
 
 I’m currently wrapping up a couple of niche, custom reverse-engineered projects and will be sharing them as open-source releases soon.
+
+*Further project details are currently private.*
 
 ---
 
@@ -81,14 +83,14 @@ Created as an exploratory project to learn the C++ language and its ecosystem.
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-### Databases & Backend Platforms
+### Databases & Cloud & Backend Platforms
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Neon](https://img.shields.io/badge/Neon-000000?style=for-the-badge&logo=neon&logoColor=00E599&color=000000)
 ![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=00E599&color=000000)
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 
-### Local AI & Coding Agents
+### Local AI & Agent Workflows
 
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
 ![Qwen](https://img.shields.io/badge/Qwen-615EFF?style=for-the-badge&logo=qwen&logoColor=white)
