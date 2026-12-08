@@ -26,8 +26,7 @@ Independent full-stack student collaboration platform featuring project manageme
 
 ### [KeyFlash](https://github.com/Daafir-Rifaad/KeyFlash)
 
-An open-source Windows utility built in C# to give visual feedback on keypress with flashing backlights.
-Specifically made for Lenovo laptop keyboards.  
+An open-source Windows utility written in C#. It's designed specifically for Lenovo laptop keyboards, It translates user keypresses into immediate, customizable flashing backlighting, giving users immediate, customizable visual confirmation of their input. I engineered it to be lightweight, reliable, and deeply integrated with the hardware to enhance the user's interactive experience.
 
 ---
 
