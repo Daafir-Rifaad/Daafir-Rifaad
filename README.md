@@ -55,6 +55,12 @@ Exploring software internals, binary analysis and reverse engineering through in
 
 ---
 
+## GitHub Activity
+
+![Contribution Chart](https://raw.githubusercontent.com/Daafir-Rifaad/Daafir-Rifaad/output/contributions.svg)
+
+---
+
 ## Technical Stack
 
 ### Programming Languages
