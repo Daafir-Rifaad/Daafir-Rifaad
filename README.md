@@ -1,18 +1,21 @@
 # DAAFIR RIFAAD
-
-**Computer Science & AI | Game Development | Reverse Engineering**
-
-I'm a Computer Science undergraduate specializing in Artificial Intelligence, with a passion for software engineering, game development, reverse engineering, and building interactive experiences while constantly exploring new technologies.
-
----
+**Computer Science & AI Undergraduate | Software Development**
 
 ## About Me
 
-- 🎓 Studying Computer Science with AI at NIBM.
-- 🎮 Interested in game development and reverse engineering.
-- 💻 Enjoy working with C++, JavaScript, and AI related topics.
-- 🛠️ Interested in understanding how software works and disassembling existing systems to build better ones.
-- 🤝 Looking for opportunites to work and collaborate on open-source projects and contributing to the tech community.
+I'm an undergraduate studying Computer Science and Artificial Intelligence at NIBM, interested in software engineering, systems development and understanding how software works internally.
+
+I enjoy building independent software projects, exploring unfamiliar technologies and investigating existing systems through reverse engineering.
+
+My interests extend across application development, low-level software, game development and AI-assisted technologies.
+
+---
+
+## Current Focus
+- Developing independent software projects.
+- Exploring software architecture and systems development.
+- Web based development and frameworks.
+- Reverse engineering and software modding.
 
 ---
 
@@ -36,7 +39,7 @@ An open-source Windows utility written in C#. It's designed specifically for Len
 
 **Status:** In Development
 
-Exploring technolies such as Phaser, JavaScript, Vite, and Node.js with browser based multiplayer game development.
+Developing browser-based multiplayer game projects, exploring game architecture, real-time communication and interactive systems using JavaScript and Phaser.
 
 *Further project details are currently private.*
 
@@ -46,7 +49,7 @@ Exploring technolies such as Phaser, JavaScript, Vite, and Node.js with browser 
 
 **Status:** In Development
 
-I’m currently wrapping up a couple of niche, custom reverse-engineered projects and will be sharing them as open-source releases soon.
+Exploring software internals, binary analysis and reverse engineering through independent research and development projects. Public documentation and releases will be added as projects become ready.
 
 *Further project details are currently private.*
 
@@ -86,16 +89,9 @@ I’m currently wrapping up a couple of niche, custom reverse-engineered project
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama&logoColor=000000)
-![OpenCode](https://img.shields.io/badge/OpenCode-FFFFFF?style=for-the-badge&logo=opencode&logoColor=000000)
 ![OpenCode Rune](https://img.shields.io/badge/OpenCode_Rune-000000?style=for-the-badge&logo=opencode&logoColor=E34F26)
 
-## Contact
+## Contact-Me
 
 - **GitHub:** [Daafir-Rifaad](https://github.com/Daafir-Rifaad)
 - **Email:** [rifaaddaafir@gmail.com](mailto:rifaaddaafir@gmail.com)
-
----
-
-> ### *" Dream without limits. Build beyond reason. "*
