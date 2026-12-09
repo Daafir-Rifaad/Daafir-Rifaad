@@ -14,7 +14,7 @@ My interests extend across application development, low-level software, game dev
 ## Current Focus
 - Developing independent software projects.
 - Exploring software architecture and systems development.
-- Web based development and frameworks.
+- Web development and application frameworks.
 - Reverse engineering and software modding.
 
 ---
@@ -23,13 +23,13 @@ My interests extend across application development, low-level software, game dev
 
 ### [AURORA](https://aurora-workspace.onrender.com/)
 
-Independent full-stack student collaboration platform featuring project management, skill tracking , messaging, file sharing and AI-assisted workflows.
+Independent full-stack student collaboration platform featuring project management, skill tracking, messaging, file sharing and AI-assisted workflows.
 
 ---
 
 ### [KeyFlash](https://github.com/Daafir-Rifaad/KeyFlash)
 
-An open-source Windows utility written in C#. It's designed specifically for Lenovo laptop keyboards, It translates user keypresses into immediate, customizable flashing backlighting, giving users immediate, customizable visual confirmation of their input. I engineered it to be lightweight, reliable, and deeply integrated with the hardware to enhance the user's interactive experience.
+An open-source Windows utility written in C# for compatible Lenovo laptop keyboards. It responds to keypresses with configurable keyboard-backlight flashes, providing immediate visual feedback while typing.
 
 ---
 
