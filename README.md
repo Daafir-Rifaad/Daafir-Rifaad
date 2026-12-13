@@ -9,6 +9,18 @@ I enjoy building independent software projects, exploring unfamiliar technologie
 
 My interests extend across application development, low-level software, game development and AI-assisted technologies.
 
+<p align="center">
+    <a href="#contact">
+        <img src="https://img.shields.io/badge/Contact%20Me-0078D4?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact Me">
+    </a>
+    <a href="#projects">
+        <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects">
+    </a>
+    <a href="#tech-stack">
+        <img src="https://img.shields.io/badge/Tech%20Stack-6C63FF?style=for-the-badge&logo=devdotto&logoColor=white" alt="Tech Stack">
+    </a>
+</p>
+
 ---
 
 ## Current Focus
@@ -19,7 +31,7 @@ My interests extend across application development, low-level software, game dev
 
 ---
 
-## Featured Projects
+<h2 id="projects">Featured Projects</h2>
 
 ### [AURORA](https://aurora-workspace.onrender.com/)
 
@@ -55,7 +67,7 @@ Exploring software internals, binary analysis and reverse engineering through in
 
 ---
 
-## Technical Stack
+<h2 id="tech-stack">Technical Stack</h2>
 
 ### Programming Languages
 
@@ -91,7 +103,7 @@ Exploring software internals, binary analysis and reverse engineering through in
 ![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![OpenCode Rune](https://img.shields.io/badge/OpenCode_Rune-000000?style=for-the-badge&logo=opencode&logoColor=E34F26)
 
-## Contact-Me
+<h2 id="contact">Contact Me</h2>
 
 - **GitHub:** [Daafir-Rifaad](https://github.com/Daafir-Rifaad)
 - **Linkedin:** [Daafir Rifaad](linkedin.com/in/rifaad-daafir-7b23593aa)
