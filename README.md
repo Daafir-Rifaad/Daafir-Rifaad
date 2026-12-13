@@ -94,4 +94,5 @@ Exploring software internals, binary analysis and reverse engineering through in
 ## Contact-Me
 
 - **GitHub:** [Daafir-Rifaad](https://github.com/Daafir-Rifaad)
+- **Linkedin:** [Daafir Rifaad](linkedin.com/in/rifaad-daafir-7b23593aa)
 - **Email:** [rifaaddaafir@gmail.com](mailto:rifaaddaafir@gmail.com)
