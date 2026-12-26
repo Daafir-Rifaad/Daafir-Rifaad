@@ -45,6 +45,14 @@ An open-source Windows utility written in C# for compatible Lenovo laptop keyboa
 
 ---
 
+### [Cynosure Projekt Canto MK.25](https://github.com/Daafir-Rifaad/CYNOSURE-PROJEKT-CANTO-MK.25)
+
+An open-source Cyberpunk 2077 enhancement mod for the Militech Canto cyberdeck. Enhances its endgame capabilities with stronger predefined upgrades and configurable Blackwall Gateway parameters.
+
+Features a Cyber Engine Tweaks configuration interface, allowing players to adjust RAM cost, upload time, bonus jumps, spread count and spread distance to suit their preferred playstyle.
+
+---
+
 ## Currently Working Projects
 
 ### Browser-Based Game Development
